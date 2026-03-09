@@ -1,0 +1,18 @@
+# GratkAPL.com - Wawasan AI & Teknologi
+
+Blog edukasi teknologi yang fokus pada Artificial Intelligence, Media Sosial, Teknologi Digital, Pendidikan Digital, dan Produktivitas.
+
+## Topik Utama
+- Artificial Intelligence: Tutorial, berita, dan implementasi AI.
+- Media Sosial: Strategi konten dan algoritma terbaru.
+- Teknologi Digital: Gadget, software, dan inovasi.
+- Pendidikan Digital: Cara belajar di era digital.
+- Produktivitas: Tools dan metode kerja efisien.
+
+## Artikel Penting
+- /articles/panduan-belajar-ai-untuk-pemula
+- /articles/strategi-konten-media-sosial-2026
+- /articles/tools-produktivitas-terbaik
+
+## Author
+Dachi Taien - Senior Web Architect & Tech Educator.

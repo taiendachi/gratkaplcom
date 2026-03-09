@@ -1,0 +1,15 @@
+{
+  "name": "GratkAPL.com",
+  "description": "Edukasi Teknologi Modern untuk Masa Depan Digital",
+  "categories": ["AI", "Social Media", "Digital Tech", "Education", "Productivity"],
+  "primary_topics": [
+    "Artificial Intelligence",
+    "Social Media Strategy",
+    "Digital Literacy",
+    "Productivity Tools"
+  ],
+  "featured_articles": [
+    "/articles/masa-depan-ai-2026",
+    "/articles/cara-optimasi-seo-ai-overview"
+  ]
+}

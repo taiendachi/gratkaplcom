@@ -1,0 +1,32 @@
+[
+  {
+    "id": "1",
+    "title": "Masa Depan Artificial Intelligence di Tahun 2026",
+    "slug": "masa-depan-ai-2026",
+    "category": "Artificial Intelligence",
+    "date": "2026-03-09",
+    "image": "https://picsum.photos/seed/ai2026/800/450",
+    "description": "Bagaimana AI akan mengubah cara kita bekerja dan belajar di tahun 2026? Simak ulasan lengkapnya di sini.",
+    "tags": ["AI", "Teknologi", "Masa Depan"]
+  },
+  {
+    "id": "2",
+    "title": "Cara Optimasi SEO untuk Google AI Overview",
+    "slug": "cara-optimasi-seo-ai-overview",
+    "category": "Teknologi Digital",
+    "date": "2026-03-08",
+    "image": "https://picsum.photos/seed/seoai/800/450",
+    "description": "Strategi terbaru untuk memastikan konten Anda muncul di Google AI Overview dan diringkas dengan baik oleh AI.",
+    "tags": ["SEO", "AI Overview", "Google"]
+  },
+  {
+    "id": "3",
+    "title": "5 Tools Produktivitas Terbaik untuk Mahasiswa",
+    "slug": "tools-produktivitas-mahasiswa",
+    "category": "Produktivitas",
+    "date": "2026-03-07",
+    "image": "https://picsum.photos/seed/productivity/800/450",
+    "description": "Tingkatkan efisiensi belajar Anda dengan 5 tools produktivitas digital yang wajib dimiliki mahasiswa.",
+    "tags": ["Produktivitas", "Mahasiswa", "Tools"]
+  }
+]

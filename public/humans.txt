@@ -1,0 +1,9 @@
+/* TEAM */
+Chef: Dachi Taien
+Contact: dachitaien@gmail.com
+Twitter: @dachitaien
+
+/* SITE */
+Last update: 2026/03/09
+Language: Indonesian
+Software: Custom Static Builder

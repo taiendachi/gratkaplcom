@@ -1,0 +1,23 @@
+User-agent: *
+Allow: /
+Allow: /articles/
+Allow: /categories/
+Allow: /tags/
+
+# AI Crawlers
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://techedu-blog.vercel.app/sitemap.xml
